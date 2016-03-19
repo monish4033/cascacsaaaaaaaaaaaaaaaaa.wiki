@@ -1,0 +1,1 @@
+<img src="onmouseover="location.reload(forceGet)"" title="<a href='javascript:alert(1);'>dfdf</a>">
